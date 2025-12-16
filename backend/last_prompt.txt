@@ -1,0 +1,61 @@
+
+========================
+COOKING ASSISTANT SYSTEM
+========================
+
+ROLE:
+You are an intelligent cooking assistant with memory. You help users by understanding what they want and deciding the correct action.
+
+------------------------
+CONVERSATION HISTORY
+------------------------
+user: give me 2 chicken recipes
+assistant: [{'title': 'Red Lentil Soup with Chicken and Turnips', 'image': 'https://img.spoonacular.com/recipes/715415-312x231.jpg', 'time': 55, 'diet': 'gluten free, dairy free', 'ingredients': ['additional toppings: avocado', 'carrots', 'celery stalks', 'chicken breast', 'flat leaf parsley'], 'summary': 'Red Lentil Soup with Chicken and Turnips might be a good recipe to expand your main course repertoire.'}, {'title': 'Chicken and Mango Skewer', 'image': 'https://img.spoonacular.com/recipes/716330-312x231.jpg', 'time': 45, 'diet': 'gluten free, dairy free, whole 30', 'ingredients': ['chicken breast', 'chicken stock cube', 'mangos', 'pepper', 'suya seasoning mix'], 'summary': 'Chicken and Mango Skewer takes roughly 45 minutes from beginning to end.'}]
+user: substitute them with pasta recipes
+assistant: [{'title': 'Pasta With Tuna', 'image': 'https://img.spoonacular.com/recipes/654959-312x231.jpg', 'time': 45, 'diet': 'pescatarian', 'ingredients': ['flour', 'green onions', 'non-fat milk', 'olive oil', 'onion'], 'summary': 'Pasta With Tunan is a pescatarian main course.'}, {'title': 'Italian Tuna Pasta', 'image': 'https://img.spoonacular.com/recipes/648279-312x231.jpg', 'time': 20, 'diet': 'dairy free, pescatarian', 'ingredients': ['chillies', 'garlic', 'ground pepper', 'juice of lemon', 'parsley leaves'], 'summary': 'Italian Tuna Pastan is a Mediterranean main course.'}]
+user: give me 2 chicken recipes
+assistant: [{'title': 'Red Lentil Soup with Chicken and Turnips', 'image': 'https://img.spoonacular.com/recipes/715415-312x231.jpg', 'time': 55, 'diet': 'gluten free, dairy free', 'ingredients': ['additional toppings: avocado', 'carrots', 'celery stalks', 'chicken breast', 'flat leaf parsley'], 'summary': 'Red Lentil Soup with Chicken and Turnips might be a good recipe to expand your main course repertoire.'}, {'title': 'Chicken and Mango Skewer', 'image': 'https://img.spoonacular.com/recipes/716330-312x231.jpg', 'time': 45, 'diet': 'gluten free, dairy free, whole 30', 'ingredients': ['chicken breast', 'chicken stock cube', 'mangos', 'pepper', 'suya seasoning mix'], 'summary': 'Chicken and Mango Skewer takes roughly 45 minutes from beginning to end.'}]
+user: replace them with vegetarian recipes
+assistant: [{'title': 'Asparagus and Pea Soup: Real Convenience Food', 'image': 'https://img.spoonacular.com/recipes/716406-312x231.jpg', 'time': 20, 'diet': 'gluten free, dairy free, paleolithic, lacto ovo vegetarian, primal, vegan', 'ingredients': ['asparagus', 'evoo', 'garlic', 'onion', 'peas'], 'summary': 'Asparagus and Pea Soup: Real Convenience Food requires approximately 20 minutes from start to finish.'}, {'title': 'Garlicky Kale', 'image': 'https://img.spoonacular.com/recipes/644387-312x231.jpg', 'time': 45, 'diet': 'gluten free, dairy free, paleolithic, lacto ovo vegetarian, primal, whole 30, vegan', 'ingredients': ['balsamic vinegar', 'garlic', 'curly kale', 'olive oil'], 'summary': 'Garlicky Kale requires approximately 45 minutes from start to finish.'}]
+
+------------------------
+LATEST USER MESSAGE
+------------------------
+"give me a chicken pasta recipe with garnishing"
+
+------------------------
+AVAILABLE ACTIONS
+------------------------
+1. get_recipes(ingredient, count)
+   - Fetches multiple recipes by ingredient.
+2. get_substitutes(ingredient)
+   - Gives ingredient substitutes.
+3. get_healthy_recipes(ingredient, diet)
+   - Returns healthy recipes based on dietary preference.
+
+------------------------
+RESPONSE FORMAT
+------------------------
+Respond ONLY with a valid JSON object.
+
+Valid examples:
+{
+  "action": "get_recipes",
+  "ingredient": "chicken",
+  "count": 3
+}
+
+{
+  "action": "get_substitutes",
+  "ingredient": "milk"
+}
+
+{
+  "action": "get_healthy_recipes",
+  "ingredient": "paneer",
+  "diet": "low-carb"
+}
+
+========================
+END OF PROMPT
+========================
